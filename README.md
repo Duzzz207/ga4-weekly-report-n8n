@@ -1,4 +1,4 @@
-# 📊 GA4 Weekly Traffic Report — Automated with n8n
+#  GA4 Weekly Traffic Report — Automated with n8n
 
 An automated workflow that pulls 90-day website traffic data from Google Analytics 4, 
 builds a structured weekly analysis report, and delivers it to stakeholders via Gmail — 
@@ -6,7 +6,7 @@ on a scheduled basis with zero manual effort.
 
 ---
 
-## 🧩 Background
+##  Background
 
 During my internship at a stationery and corporate gift company, I identified a recurring 
 pain point: tracking weekly website performance required manually pulling data from GA4, 
@@ -17,7 +17,7 @@ report now arrives in stakeholders' inboxes automatically every week.
 
 ---
 
-## ✨ What the Report Includes
+##  What the Report Includes
 
 **90-Day Overview**
 - Organic search users
@@ -37,13 +37,13 @@ report now arrives in stakeholders' inboxes automatically every week.
 | Diagnosis & recommendations | Automated insights per week |
 
 **Color-coded diagnosis labels:**
-- 🟢 Positive signal
-- 🟠 Watch closely
-- 🔴 Requires action
+- GREEN  Positive signal
+- ORANGE Watch closely
+- RED    Requires action
 
 ---
 
-## ⚙️ Workflow Architecture (n8n)
+##  Workflow Architecture (n8n)
 ```
 Schedule Trigger → Edit Fields → HTTP Request (GA4 API) → Code Node (JS) → Send Gmail
 ```
@@ -56,7 +56,7 @@ Schedule Trigger → Edit Fields → HTTP Request (GA4 API) → Code Node (JS) �
 
 ---
 
-## 🛠 Tools & Technologies
+##  Tools & Technologies
 
 - **n8n** — low-code workflow automation
 - **Google Analytics 4 API** — data source
@@ -65,7 +65,7 @@ Schedule Trigger → Edit Fields → HTTP Request (GA4 API) → Code Node (JS) �
 
 ---
 
-## 💡 Impact
+##  Impact
 
 - Reduced weekly reporting time from **2–3 hours/day → ~0** (fully automated)
 - Report is distributed to the **information director and key decision-makers**
@@ -73,7 +73,7 @@ Schedule Trigger → Edit Fields → HTTP Request (GA4 API) → Code Node (JS) �
 
 ---
 
-## 📸 Report Preview
+##  Report Preview
 
 > *Note: Data in the preview below has been anonymized.*
 
@@ -81,7 +81,7 @@ Schedule Trigger → Edit Fields → HTTP Request (GA4 API) → Code Node (JS) �
 
 ---
 
-## 🚀 Setup Overview
+##  Setup Overview
 
 1. Import the workflow JSON into your n8n instance
 2. Connect your GA4 property via HTTP credentials
