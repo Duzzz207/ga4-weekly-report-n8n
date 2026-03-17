@@ -60,7 +60,7 @@ Schedule Trigger → Edit Fields → HTTP Request (GA4 API) → Code Node (JS) �
 
 - **n8n** — low-code workflow automation
 - **Google Analytics 4 API** — data source
-- **JavaScript** — report logic and HTML generation
+- **JavaScript (Node.js)** — for data transformation and dynamic HTML templating
 - **Gmail API** — email delivery
 
 ---
@@ -88,6 +88,10 @@ Schedule Trigger → Edit Fields → HTTP Request (GA4 API) → Code Node (JS) �
 3. Authorize Gmail via OAuth2
 4. Set your Property ID, recipient email, and schedule
 5. Activate the workflow
+
+---
+Note on Implementation:
+This project follows a low-code development approach. I designed the workflow architecture and data logic using n8n, while leveraging AI-assisted tools to optimize the JavaScript snippets for data formatting and report rendering. This allowed me to focus on the business logic and the actionability of the analytics insights.
 
 ---
 
