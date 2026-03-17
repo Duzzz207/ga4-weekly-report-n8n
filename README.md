@@ -10,9 +10,9 @@ on a scheduled basis with zero manual effort.
 
 During my internship at a stationery and corporate gift company, I identified a recurring 
 pain point: tracking weekly website performance required manually pulling data from GA4, 
-formatting it into a report, and verifying accuracy — a process that took 2–3 hours daily.
+formatting it into a report, and verifying accuracy — a process that took 2–3 hours weekly.
 
-I built this automation to eliminate that bottleneck entirely. After a ~2-hour setup, the 
+I built this automation to eliminate that bottleneck. After a ~2-hour setup, the 
 report now arrives in stakeholders' inboxes automatically every week.
 
 ---
@@ -32,7 +32,7 @@ report now arrives in stakeholders' inboxes automatically every week.
 | User growth | Week-over-week change (%) |
 | Sessions | Total sessions |
 | Session growth | Week-over-week change (%) |
-| Avg. bounce rate | Color-coded: green / orange / red |
+| Avg. bounce rate | Color-coded: green/orange/red |
 | Avg. session duration | Color-coded by engagement level |
 | Diagnosis & recommendations | Automated insights per week |
 
@@ -67,7 +67,7 @@ Schedule Trigger → Edit Fields → HTTP Request (GA4 API) → Code Node (JS) �
 
 ##  Impact
 
-- Reduced weekly reporting time from **2–3 hours/day → ~0** (fully automated)
+- Reduced weekly reporting time from **2–3 hours/week → ~0** (fully automated)
 - Report is distributed to the **information director and key decision-makers**
 - Enables consistent, error-free tracking without manual intervention
 
